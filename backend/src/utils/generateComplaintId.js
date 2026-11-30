@@ -18,6 +18,5 @@ export const generateComplaintId = async () => {
     { upsert: true, returnDocument: "after", setDefaultsOnInsert: true }
   );
 
-  const number = counter.seq < 1001 ? 1001 : counter.seq;
   return `FMC-${number}`;
 };
